@@ -1,0 +1,59 @@
+{
+  "storage": [
+    {
+      "id": 1,
+      "name": "Проект 'Звезда' (Demo)",
+      "type": "repo",
+      "parentId": 0,
+      "children": [
+        {
+          "id": 101,
+          "name": "Документация",
+          "type": "folder",
+          "parentId": 1,
+          "children": [
+            {
+              "id": 1011,
+              "name": "Техническое Задание",
+              "type": "text",
+              "content": "Основной текст ТЗ для DeepSky Storage.",
+              "parentId": 101,
+              "children": []
+            },
+            {
+              "id": 1012,
+              "name": "План Ссылок",
+              "type": "link",
+              "content": "https://docs.api.com",
+              "parentId": 101,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 102,
+          "name": "Исходный Код (Demo)",
+          "type": "folder",
+          "parentId": 1,
+          "children": []
+        },
+        {
+          "id": 103,
+          "name": "Конфигурация",
+          "type": "text",
+          "content": "Настройки: Theme=DeepSky, Lang=RU",
+          "parentId": 1,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Личные Файлы",
+      "type": "repo",
+      "parentId": 0,
+      "children": []
+    }
+  ],
+  "nextId": 1000
+}
